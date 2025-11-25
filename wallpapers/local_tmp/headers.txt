@@ -1,0 +1,42 @@
+:authority
+hdqwalls.com
+:method
+GET
+:path
+/category/girls-wallpapers
+:scheme
+https
+accept
+text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8
+accept-encoding
+gzip, deflate, br, zstd
+accept-language
+en-US,en;q=0.8
+cache-control
+max-age=0
+cookie
+hdqwalls_csrf=372bff47b1af5d90eb33b8e39dca7ec0; hdqwalls_theme=dark; cf_clearance=ddPaNeTgdk16J_Fcm2Bb9n_R1REOU5h1FGlkrLnsySY-1763727657-1.2.1.1-WDta0G0FeRHRzEBv6n11LcL2XtLK1yOcwL9sdNS_oA_a2r.H6_VojB5ygyrXcyfR0cORKmMJoKR6FvnRl6RmYTlVjEipQ8oP64iswd9TWEXflyGLtm.23sMDaF8qVmt7eLhO77Pq98mY8rxEd.43sTwIoiaH9LCeplvGJ4D4x9x3ydfnUVXusUWBcjj1BHGThvEVHQLIyqlmORsFIOdATOMh8dN0sbp6IFsTJm7O8RA
+priority
+u=0, i
+referer
+https://hdqwalls.com/
+sec-ch-ua
+"Chromium";v="142", "Brave";v="142", "Not_A Brand";v="99"
+sec-ch-ua-mobile
+?0
+sec-ch-ua-platform
+"Windows"
+sec-fetch-dest
+document
+sec-fetch-mode
+navigate
+sec-fetch-site
+same-origin
+sec-fetch-user
+?1
+sec-gpc
+1
+upgrade-insecure-requests
+1
+user-agent
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36

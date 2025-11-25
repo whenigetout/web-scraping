@@ -73,7 +73,7 @@ AUTOTHROTTLE_ENABLED = False
 
 COOKIES_ENABLED = False
 
-LOG_ENABLED = False
+LOG_ENABLED = True
 
 
 # Enable and configure the AutoThrottle extension (disabled by default)

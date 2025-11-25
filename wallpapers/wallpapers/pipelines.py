@@ -22,7 +22,7 @@ class SQLitePipeline:
 
         # Create table
         self.cur.execute("""
-            CREATE TABLE IF NOT EXISTS wallpapers (
+            CREATE TABLE IF NOT EXISTS wallpapers_webarchive (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
                 url TEXT UNIQUE
             )
@@ -32,7 +32,7 @@ class SQLitePipeline:
     def process_item(self, item, spider):
         try:
             self.cur.execute(
-                "INSERT OR IGNORE INTO wallpapers (url) VALUES (?)",
+                "INSERT OR IGNORE INTO wallpapers_webarchive (url) VALUES (?)",
                 (item["url"],)
             )
             self.conn.commit()
